@@ -1859,10 +1859,28 @@ img.zoom-img {
 }
 .tldr-column ul.tldr li { margin-bottom: 0.45rem; line-height: 1.35; }
 .tldr-column .contact {
-  font-size: 1.7rem;
-  margin-top: 0.3rem;
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  margin-top: 0.6rem;
   margin-bottom: 2.5rem;
-  color: var(--muted);
+}
+.tldr-column .contact-label {
+  font-size: 1.7rem;
+  line-height: 1;
+}
+.tldr-column .contact-icon {
+  display: inline-flex;
+  line-height: 0;
+  color: var(--link);
+}
+.tldr-column .contact-icon:hover {
+  color: var(--link-hover);
+}
+.tldr-column .contact-icon svg {
+  width: 22px;
+  height: 22px;
+  display: block;
 }
 
 /* Vertical spacing between top-level sections on the home page */
