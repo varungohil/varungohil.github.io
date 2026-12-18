@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://varungohil.github.io/sitemap.xml
